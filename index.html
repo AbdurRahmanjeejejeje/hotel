@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary Heritage - Fine Dining Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-r from-yellow-50 to-white" style="font-family: 'Montserrat', sans-serif;">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md border-b border-gray-200 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div style="font-family: 'Playfair Display', serif;" class="text-2xl font-bold text-black">CULINARY HERITAGE</div>
+                <div class="hidden md:flex gap-8 items-center">
+                    <a href="#home" class="font-bold text-black text-sm uppercase tracking-wider border-b-2 border-yellow-700">Home</a>
+                    <a href="#menu" class="font-semibold text-gray-600 text-sm uppercase tracking-wider hover:text-black transition">Menu</a>
+                    <a href="#about" class="font-semibold text-gray-600 text-sm uppercase tracking-wider hover:text-black transition">About</a>
+                    <a href="#reservation" class="font-semibold text-gray-600 text-sm uppercase tracking-wider hover:text-black transition">Reservations</a>
+                    <a href="#contact" class="font-semibold text-gray-600 text-sm uppercase tracking-wider hover:text-black transition">Contact</a>
+                    <button onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})" class="bg-black text-white px-6 py-2 rounded-lg hover:bg-gray-800 transition font-semibold text-sm tracking-wider uppercase">Book a Table</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 min-h-screen bg-cover bg-center relative flex items-center justify-center" style="background-image: linear-gradient(90deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.7) 100%), url('https://www.figma.com/api/mcp/asset/f43ddd14-5652-4336-9c9d-48d7d9afcd09');">
+        <div class="text-center max-w-4xl px-6 sm:px-12">
+            <h1 style="font-family: 'Playfair Display', serif;" class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">A Symphony of Flavors</h1>
+            <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed">Experience the art of fine dining where tradition meets innovation. Every plate is a masterpiece, every flavor a note in an unforgettable culinary performance.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})" class="bg-black text-white px-10 py-4 rounded-lg hover:bg-gray-800 transition font-semibold tracking-widest uppercase">Book a Table</button>
+                <button class="border-2 border-white text-white px-10 py-4 rounded-lg hover:bg-white/10 transition font-semibold tracking-widest uppercase">View Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-yellow-700 font-bold text-sm tracking-widest uppercase mb-4">OUR HERITAGE</p>
+                    <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-black mb-6">Our Culinary Journey</h2>
+                    <p class="text-gray-700 mb-6 leading-relaxed">Culinary Heritage began with a simple vision: to honor the timeless techniques of classical gastronomy while embracing the vibrant possibilities of modern flavors.</p>
+                    <div class="border-l-4 border-yellow-400 pl-6 mb-8">
+                        <p class="italic text-gray-600">"Hospitality is not a service, it is a philosophy. We invite you into our home to share in the stories we tell through our ingredients."</p>
+                    </div>
+                    <button class="font-semibold text-black border-b-2 border-black pb-2 hover:text-gray-700 transition">READ OUR FULL STORY →</button>
+                </div>
+                <div class="relative">
+                    <img src="https://www.figma.com/api/mcp/asset/c022f872-3b82-45f0-b210-b557e93d1cee" alt="Restaurant" class="rounded-lg shadow-lg w-full">
+                    <div class="absolute -bottom-12 -right-12 bg-yellow-400 rounded-lg p-8 shadow-lg max-w-xs hidden md:block">
+                        <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-italic text-gray-900 mb-2">Est. 1984</h3>
+                        <p class="text-sm text-yellow-900">Four decades of culinary mastery and heartfelt hospitality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="bg-gray-800 text-white py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-semibold text-yellow-400 mb-2">Exclusive Dining Experience</h3>
+                <p class="text-gray-300">Reserve Your Table for Just ₹1 — Limited Slots Available Daily.</p>
+            </div>
+            <a href="https://payments.cashfree.com/forms/getaudit" target="_blank" class="bg-yellow-400 text-yellow-900 px-8 py-5 rounded-full font-semibold tracking-widest uppercase hover:bg-yellow-300 transition shadow-lg hover:shadow-xl">Claim Offer Now</a>
+        </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section id="menu" class="py-20 px-4 sm:px-6 lg:px-8 bg-yellow-50">
+        <div class="max-w-6xl mx-auto">
+            <p class="text-yellow-700 font-bold text-sm tracking-widest uppercase text-center mb-4">THE SELECTION</p>
+            <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-black text-center mb-12">Signature Dishes</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-yellow-50 border border-gray-300/30 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://www.figma.com/api/mcp/asset/ac7e395e-a892-4313-b59c-0d831e91ca16" alt="Truffle Risotto" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-semibold text-gray-900">Truffle Risotto</h3>
+                            <p class="text-yellow-700 font-semibold">₹1,450</p>
+                        </div>
+                        <p class="text-gray-700 mb-4">Arborio rice slowly simmered with forest mushrooms and finished with black truffle butter.</p>
+                        <div class="flex gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-semibold">Vegetarian</span>
+                            <span class="bg-orange-100 text-orange-900 px-3 py-1 rounded-full text-xs font-semibold">Chef's Choice</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-yellow-50 border border-gray-300/30 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://www.figma.com/api/mcp/asset/78313b23-5a04-4f45-8f05-2bebc7259bd1" alt="Pan-Seared Sea Bass" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-semibold text-gray-900">Pan-Seared Sea Bass</h3>
+                            <p class="text-yellow-700 font-semibold">₹1,850</p>
+                        </div>
+                        <p class="text-gray-700 mb-4">Wild-caught sea bass, lemon-butter reduction, served with roasted seasonal greens.</p>
+                        <div class="flex gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-semibold">Seafood</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-semibold">Gluten-Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-yellow-50 border border-gray-300/30 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <img src="https://www.figma.com/api/mcp/asset/ac7a546b-cd33-4f2e-9a12-43a07d703c8a" alt="Signature Wagyu Steak" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-semibold text-gray-900">Signature Wagyu Steak</h3>
+                            <p class="text-yellow-700 font-semibold">₹3,200</p>
+                        </div>
+                        <p class="text-gray-700 mb-4">A5 Grade Wagyu beef, red wine glaze, accompanied by truffle-infused pommes purée.</p>
+                        <div class="flex gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-semibold">Signature</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-yellow-50 rounded-lg p-8 text-center hover:shadow-md transition">
+                    <div class="text-5xl mb-4">🌾</div>
+                    <h3 class="font-bold text-gray-900 uppercase mb-3 text-sm tracking-wider">Fresh Ingredients</h3>
+                    <p class="text-gray-600 text-sm">Farm-to-table excellence in every bite.</p>
+                </div>
+                <div class="bg-yellow-50 rounded-lg p-8 text-center hover:shadow-md transition">
+                    <div class="text-5xl mb-4">👨‍🍳</div>
+                    <h3 class="font-bold text-gray-900 uppercase mb-3 text-sm tracking-wider">Expert Chefs</h3>
+                    <p class="text-gray-600 text-sm">Masterfully crafted culinary artistry.</p>
+                </div>
+                <div class="bg-yellow-50 rounded-lg p-8 text-center hover:shadow-md transition">
+                    <div class="text-5xl mb-4">🏠</div>
+                    <h3 class="font-bold text-gray-900 uppercase mb-3 text-sm tracking-wider">Cozy Atmosphere</h3>
+                    <p class="text-gray-600 text-sm">Intimate setting for lasting memories.</p>
+                </div>
+                <div class="bg-yellow-50 rounded-lg p-8 text-center hover:shadow-md transition">
+                    <div class="text-5xl mb-4">⭐</div>
+                    <h3 class="font-bold text-gray-900 uppercase mb-3 text-sm tracking-wider">Exceptional Service</h3>
+                    <p class="text-gray-600 text-sm">Attentive care that exceeds expectations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section id="reservation" class="py-20 px-4 sm:px-6 lg:px-8 bg-yellow-50">
+        <div class="max-w-2xl mx-auto">
+            <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-black text-center mb-4">Reserve Your Table</h2>
+            <p class="text-center text-gray-700 mb-12">Join us for an unforgettable evening. Secure your preferred timing below.</p>
+            
+            <div class="bg-white border border-gray-300 rounded-xl p-8 shadow-lg">
+                <div id="successMessage" class="hidden bg-green-500 text-white p-4 rounded-lg mb-6 text-center">
+                    ✓ Reservation saved successfully! Redirecting to payment...
+                </div>
+                <div id="errorMessage" class="hidden bg-red-500 text-white p-4 rounded-lg mb-6 text-center">
+                    ✗ Error saving reservation. Please try again.
+                </div>
+
+                <form id="reservationForm">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <!-- Name -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Full Name</label>
+                            <input type="text" name="name" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 transition" placeholder="John Doe" required>
+                        </div>
+                        <!-- Phone -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Phone Number</label>
+                            <input type="tel" name="phone" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 transition" placeholder="+91 98765 43210" required>
+                        </div>
+                        <!-- Email -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Email Address</label>
+                            <input type="email" name="email" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 transition" placeholder="john@example.com" required>
+                        </div>
+                        <!-- Guest Number -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Number of Guests</label>
+                            <select name="guestNumber" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 bg-white transition" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8+ Guests</option>
+                            </select>
+                        </div>
+                        <!-- Date -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Preferred Date</label>
+                            <input type="date" name="date" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 transition" required>
+                        </div>
+                        <!-- Time -->
+                        <div>
+                            <label class="text-xs font-bold text-gray-600 uppercase tracking-wider block mb-2">Preferred Time</label>
+                            <select name="time" class="w-full border-b-2 border-gray-300 focus:border-yellow-700 focus:outline-none py-3 px-0 bg-white transition" required>
+                                <option value="">Select time</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="11:30 AM">11:30 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="12:30 PM">12:30 PM</option>
+                                <option value="1:00 PM">1:00 PM</option>
+                                <option value="1:30 PM">1:30 PM</option>
+                                <option value="5:00 PM">5:00 PM</option>
+                                <option value="5:30 PM">5:30 PM</option>
+                                <option value="6:00 PM">6:00 PM</option>
+                                <option value="6:30 PM">6:30 PM</option>
+                                <option value="7:00 PM">7:00 PM</option>
+                                <option value="7:30 PM">7:30 PM</option>
+                                <option value="8:00 PM">8:00 PM</option>
+                                <option value="8:30 PM">8:30 PM</option>
+                                <option value="9:00 PM">9:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-black text-white py-5 rounded-lg hover:bg-gray-800 transition font-semibold tracking-widest uppercase">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <p class="text-yellow-700 font-bold text-sm tracking-widest uppercase text-center mb-4">VOICES</p>
+            <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-black text-center mb-12">Guest Experiences</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="bg-yellow-50 rounded-lg p-8">
+                    <div class="flex gap-1 mb-6">
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                    </div>
+                    <p class="italic text-gray-900 mb-6">"The Truffle Risotto was an absolute revelation. From the moment we walked in, the service was impeccable. Truly a symphony of flavors."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://www.figma.com/api/mcp/asset/d900c0df-9e2f-42d9-9d43-608cef1ab67d" alt="Sarah Jenkins" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-semibold text-gray-900">Sarah Jenkins</p>
+                            <p class="text-xs text-gray-600 uppercase">Food Critic</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-yellow-50 rounded-lg p-8">
+                    <div class="flex gap-1 mb-6">
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                    </div>
+                    <p class="italic text-gray-900 mb-6">"Perfect for our anniversary. The atmosphere is quiet and luxurious. The Wagyu steak is hands down the best I've ever had in the city."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://www.figma.com/api/mcp/asset/8c11074b-101d-4015-a8e5-9e0b5a62c6d0" alt="Michael Chen" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-semibold text-gray-900">Michael Chen</p>
+                            <p class="text-xs text-gray-600 uppercase">Regular Guest</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-yellow-50 rounded-lg p-8">
+                    <div class="flex gap-1 mb-6">
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                        <span class="text-yellow-700">★</span>
+                    </div>
+                    <p class="italic text-gray-900 mb-6">"Exquisite presentation and very thoughtful wine pairings. The staff's knowledge of the menu is impressive. A must-visit!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://www.figma.com/api/mcp/asset/062cf51b-8528-4cde-b16b-5f5b5cb9c58a" alt="Elena Rodriguez" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-semibold text-gray-900">Elena Rodriguez</p>
+                            <p class="text-xs text-gray-600 uppercase">Travel Blogger</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-yellow-50">
+        <div class="max-w-2xl mx-auto">
+            <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-black text-center mb-12">Common Enquiries</h2>
+            
+            <div class="space-y-4">
+                <details class="bg-yellow-50 border border-gray-300/30 rounded-lg p-6 cursor-pointer hover:shadow-md transition group">
+                    <summary class="font-semibold text-gray-900 flex justify-between items-center select-none">
+                        <span style="font-family: 'Playfair Display', serif;" class="text-lg">Reservation Policies</span>
+                        <span class="group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-700">We require 24-hour notice for reservations and honor first-come, first-served during peak hours.</p>
+                </details>
+
+                <details class="bg-yellow-50 border border-gray-300/30 rounded-lg p-6 cursor-pointer hover:shadow-md transition group">
+                    <summary class="font-semibold text-gray-900 flex justify-between items-center select-none">
+                        <span style="font-family: 'Playfair Display', serif;" class="text-lg">Opening Hours</span>
+                        <span class="group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-700">Tuesday - Thursday: 12 PM - 10 PM | Friday - Saturday: 12 PM - 11 PM | Sunday: 12 PM - 9 PM | Closed Mondays</p>
+                </details>
+
+                <details class="bg-yellow-50 border border-gray-300/30 rounded-lg p-6 cursor-pointer hover:shadow-md transition group">
+                    <summary class="font-semibold text-gray-900 flex justify-between items-center select-none">
+                        <span style="font-family: 'Playfair Display', serif;" class="text-lg">Dietary Accommodations</span>
+                        <span class="group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-700">We accommodate vegetarian, vegan, gluten-free, and other dietary restrictions. Please inform us at reservation.</p>
+                </details>
+
+                <details class="bg-yellow-50 border border-gray-300/30 rounded-lg p-6 cursor-pointer hover:shadow-md transition group">
+                    <summary class="font-semibold text-gray-900 flex justify-between items-center select-none">
+                        <span style="font-family: 'Playfair Display', serif;" class="text-lg">Parking</span>
+                        <span class="group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-700">Complimentary valet parking available for all our guests. Please mention your arrival time.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-gray-900 mb-8">Get in Touch</h2>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex gap-4">
+                            <div class="text-2xl">📍</div>
+                            <div>
+                                <p class="font-semibold text-gray-900 uppercase text-sm tracking-wider">Address</p>
+                                <p class="text-gray-700">123 Heritage Lane, Gastronomy District<br>Mumbai, MH 400001</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-2xl">📞</div>
+                            <div>
+                                <p class="font-semibold text-gray-900 uppercase text-sm tracking-wider">Phone</p>
+                                <p class="text-gray-700">+91 22 4567 8900</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-2xl">✉️</div>
+                            <div>
+                                <p class="font-semibold text-gray-900 uppercase text-sm tracking-wider">Email</p>
+                                <p class="text-gray-700">reservations@culinaryheritage.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 style="font-family: 'Playfair Display', serif;" class="text-2xl font-semibold text-gray-900 mb-4">Follow Our Journey</h3>
+                        <div class="flex gap-4">
+                            <button class="bg-gray-200 hover:bg-gray-300 transition w-10 h-10 rounded-full text-sm font-bold">IG</button>
+                            <button class="bg-gray-200 hover:bg-gray-300 transition w-10 h-10 rounded-full text-sm font-bold">FB</button>
+                            <button class="bg-gray-200 hover:bg-gray-300 transition w-10 h-10 rounded-full text-sm font-bold">TW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="bg-gray-200 rounded-lg h-96 flex items-center justify-center relative overflow-hidden">
+                    <img src="https://www.figma.com/api/mcp/asset/20bfe7d4-7eaf-48ca-b6ed-8c7984c9baa1" alt="Map" class="w-full h-full object-cover opacity-50">
+                    <div class="absolute bg-white border-2 border-yellow-700 rounded-lg p-6 shadow-lg">
+                        <img src="https://www.figma.com/api/mcp/asset/ea6d440a-76c9-4d0a-b42e-ccaa39a70fcd" alt="Logo" class="w-32 h-auto mb-2">
+                        <p class="font-semibold text-gray-900 text-sm">Culinary Heritage</p>
+                        <p class="text-xs text-gray-600">Open Now</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <h2 style="font-family: 'Playfair Display', serif;" class="text-4xl font-semibold text-white mb-6">CULINARY HERITAGE</h2>
+                    <p class="text-gray-400 mb-6">Join our newsletter to receive invitations to private tasting events and seasonal menu launches.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Email Address" class="flex-1 px-4 py-3 rounded-lg bg-white/10 text-white placeholder-gray-400 border border-white/20 focus:outline-none">
+                        <button class="bg-yellow-400 text-yellow-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">Join</button>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-yellow-400 font-semibold uppercase mb-4 text-sm tracking-wider">Quick Links</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Private Events</a></li>
+                        <li><a href="#" class="hover:text-white transition">Gift Cards</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-yellow-400 font-semibold uppercase mb-4 text-sm tracking-wider">Legal</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>© 2024 Culinary Heritage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const APPSCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwM6P9nJkVSDnlaKOMnymw9KEjzDyHdgdodzhhr75SAmz32cLiFVQB52fzlSuwZw5Hf4w/exec';
+        const PAYMENT_URL = 'https://payments.cashfree.com/forms/getaudit';
+
+        const form = document.getElementById('reservationForm');
+        const successMessage = document.getElementById('successMessage');
+        const errorMessage = document.getElementById('errorMessage');
+
+        function showSuccess() {
+            successMessage.classList.remove('hidden');
+            errorMessage.classList.add('hidden');
+            setTimeout(() => {
+                window.open(PAYMENT_URL, '_blank');
+            }, 2000);
+        }
+
+        function showError() {
+            errorMessage.classList.remove('hidden');
+            successMessage.classList.add('hidden');
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(form);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                guestNumber: formData.get('guestNumber'),
+                date: formData.get('date'),
+                time: formData.get('time')
+            };
+
+            successMessage.classList.add('hidden');
+            errorMessage.classList.add('hidden');
+
+            try {
+                const url = APPSCRIPT_URL + '?' + new URLSearchParams(data).toString();
+
+                fetch(url, {
+                    method: 'GET',
+                    mode: 'no-cors'
+                }).then(() => {
+                    showSuccess();
+                    form.reset();
+                }).catch(() => {
+                    showError();
+                });
+
+            } catch (error) {
+                showError();
+            }
+        });
+    </script>
+</body>
+</html>
